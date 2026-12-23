@@ -89,6 +89,15 @@ of removing the noise. There were no divergent transitions, but the largest
 R-hat was 1.03 with 4 chains of 2,000 iterations, so longer chains are needed
 before leaning on any single interval.
 
+## Exploratory check
+
+[Occasions by reliability](exploratory/occasions_by_reliability/README.md) asks
+what happens when people have few occasions as well as noisy items. It is
+separate from the core study above. In short: few occasions make people look
+more different in how much they fluctuate, noisy items make them look more
+alike, and a location-scale model fitted to the item mean fixes the first but
+not the second.
+
 ## Run it
 
 Needs R and, from the repo root:
