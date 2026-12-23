@@ -1,3 +1,8 @@
+# Plain Rscript has no CRAN mirror set, so choose one if none is configured.
+if ("@CRAN@" %in% getOption("repos")) {
+  options(repos = c(CRAN = "https://cloud.r-project.org"))
+}
+
 # Packages for steps 1 to 4 and the tests:
 install.packages(c("glmmTMB", "ggplot2", "testthat"))
 
