@@ -1,0 +1,22 @@
+"reliability","check","input","simulated","se","ok"
+0.8,"variance of person levels u",1,1.05409952338622,0.02,TRUE
+0.8,"SD of log variance a",0.5,0.498952461394988,0.005,TRUE
+0.8,"correlation of u and a",0,-0.00162864933935749,0.014142135623731,TRUE
+0.8,"mean of eps^2 / exp(a)",1,1.0012007391743,0.00267261241912424,TRUE
+0.8,"item noise variance psi",1,1.00132419358129,0.00133630620956212,TRUE
+0.8,"largest item noise correlation",0,-0.00326313737119787,0.00188982236504614,TRUE
+0.8,"reliability of item mean, typical people",0.8,0.798249242671694,0.00339550499225152,TRUE
+0.5,"variance of person levels u",1,0.996651425419637,0.02,TRUE
+0.5,"SD of log variance a",0.5,0.500156850458018,0.005,TRUE
+0.5,"correlation of u and a",0,-0.0134162635272124,0.014142135623731,TRUE
+0.5,"mean of eps^2 / exp(a)",1,0.998955756592683,0.00267261241912424,TRUE
+0.5,"item noise variance psi",4,3.99896088992767,0.00534522483824849,TRUE
+0.5,"largest item noise correlation",0,-0.00351434415362291,0.00188982236504614,TRUE
+0.5,"reliability of item mean, typical people",0.5,0.502215258422961,0.00335125460944443,TRUE
+0.35,"variance of person levels u",1,1.01297742626942,0.02,TRUE
+0.35,"SD of log variance a",0.5,0.499637577086064,0.005,TRUE
+0.35,"correlation of u and a",0,0.00604399486408297,0.014142135623731,TRUE
+0.35,"mean of eps^2 / exp(a)",1,1.00206837612329,0.00267261241912424,TRUE
+0.35,"item noise variance psi",7.42857142857143,7.44202069633124,0.00992684612817576,TRUE
+0.35,"largest item noise correlation",0,-0.00275531171635387,0.00188982236504614,TRUE
+0.35,"reliability of item mean, typical people",0.35,0.351167830420791,0.00263523138347365,TRUE
